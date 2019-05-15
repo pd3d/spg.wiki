@@ -73,7 +73,7 @@ The following steps will guide users through the **spg** using the **cruciform**
     *   The **VDB Combine** node will be used to complete this boolean operation
     *   More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/vdbcombine.html)
 
-![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_combine.PNG)
+![Combine Volumes](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_combine.PNG)
 
 9.  **Geometry Conversion**
     *   After performing the combination, two important volumes remain:
@@ -89,14 +89,23 @@ The following steps will guide users through the **spg** using the **cruciform**
         *   **Voxel Printing** requires advanced voxel-based printers and printing software
             *   _To do..._ 
 
-![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_remeshpheres_multiview.PNG)
+![Spheres Remesh](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_remeshpheres_multiview.PNG)
 
-![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_remesh.PNG)
+![Cruciform Remesh](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_remesh.PNG)
 
     
 
 10.  **Mesh Reduction**
-     *   Reduction of mesh resolution, while conserving features, for more efficient data storage
+     *   Polygon count reduction trims the size of the output file
+     *   The **PolyReduce** node can reduce the number of polygons describing the input mesh by percentage and quality
+     *   The polygon reduction can be mediated to ensure the preservation of important features
+     *   More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/polyreduce.html)
+
+![Polyreduce 100%](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_polyreduce_100.PNG)
+
+![Polyreduce 25%](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_polyreduce_25.PNG)
+
+![File Size Comparison](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_polyreduce_25.PNG)   
 
 11.  **Optimization**
      *   Iterative checks on output meshes
