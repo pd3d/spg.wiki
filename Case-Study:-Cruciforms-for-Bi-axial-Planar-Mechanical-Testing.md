@@ -85,14 +85,16 @@ The following steps will guide users through the **spg** using the **cruciform**
         *   **Surface Printing** (or standard printing) requires converting volumes to surface files (i.e. .STL, .OBJ)
             *   The **Convert VDB** node transforms the voxel-based volume into a surface mesh
             *   This node must be used on both the voxel-based speckles and cruciform
-            *   More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/convertvdb.html)  
+            *   More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/convertvdb.html)
+
+        *   **Voxel Printing** requires advanced voxel-based printers and printing software
+            *   _To do..._ 
 
 ![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_remeshpheres_multiview.PNG)
 
 ![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_remesh.PNG)
 
-        *   **Voxel Printing** requires advanced voxel-based printers and printing software
-            *   _To do..._     
+    
 
 10.  **Mesh Reduction**
     *   Reduction of mesh resolution, while conserving features, for more efficient data storage
