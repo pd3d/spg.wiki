@@ -76,6 +76,10 @@ The following steps will guide users through the **spg** using the **cruciform**
 
 ![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_combine.PNG)
 
+9.  **Geometry Conversion**
+    *   After performing the combination, two important volumes remain:
+        *   Voxel-base Speckles _(direct output of 7.)_
+        *   Voxel-base Cruciform wo. Speckles _(direct output of 8.)_
 
 ---
 
