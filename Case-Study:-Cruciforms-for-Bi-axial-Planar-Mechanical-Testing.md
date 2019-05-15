@@ -54,10 +54,13 @@ The following steps will guide users through the **spg** using the **cruciform**
 ![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_randpoints.PNG)
 
 6.  **Generating and Distributing Speckles**
-
+    *   Generating speckles requires the use of a geometry primitive like a sphere (others could be used)
+    *   The **Copy Stamp** node replicates the generated sphere over each point generated previously
     *   More information about the sphere node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/sphere.html)
     *   More information about the copy node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/copy.html) 
- 
+
+![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_spheres_multiview.PNG)
+
 4.  **Erode Volume**
 
 4.  **Erode Volume**
