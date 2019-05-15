@@ -86,7 +86,7 @@ The following steps will guide users through the **spg** using the **cruciform**
             *   This node must be used on both the voxel-based speckles and cruciform
             *   More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/convertvdb.html)  
 
-![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_remeshspheres_multiview.PNG)
+![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_remeshpheres_multiview.PNG)
 
 ![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_remesh.PNG)
 ---
