@@ -73,6 +73,10 @@ The following steps will guide users through the **spg** using the **cruciform**
     *   To create the desired volumetric speckle pattern, the voxel-based speckles will be subtracted from the original voxel-based cruciform
     *   The **VDB Combine** node will be used to complete this boolean operation
     *   More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/vdbcombine.html)
+
+![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_combine.PNG)
+
+
 ---
 
 ## Discussion
