@@ -28,7 +28,7 @@ The following steps will guide users through the **spg** using the **cruciform**
     This node was created for OCD freaks. Use its `Move Centroid to Origin` button to center the input geometry
     
 3.  **Convert Input Geometry from a Surface Mesh to a Voxel-based Volume (Voxelization)**
-    *   This node converts the input geometry, tipically in a surface mesh form (.STL, .OBJ), into a voxel-based volume
+    *   The **VDB from Polygons** node converts the input geometry, tipically in a surface mesh form (.STL, .OBJ), into a voxel-based volume
     *   The process uses [VDB standards](https://www.openvdb.org/about/)
     *   More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/vdbfrompolygons.html)
     
@@ -61,7 +61,13 @@ The following steps will guide users through the **spg** using the **cruciform**
 
 ![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_spheres_multiview.PNG)
 
-4.  **Erode Volume**
+4.  **Convert Speckles to Voxel-based Volumes**
+    *   Speckles must be converted to volumes in order to perform boolean operations
+    *   The **VDB from Polygons** node converts the input geometry, tipically in a surface mesh form (.STL, .OBJ), into a voxel-based volume
+    *   The process uses [VDB standards](https://www.openvdb.org/about/)
+    *   More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/vdbfrompolygons.html)
+
+![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_voxelspheres_multiview.PNG)
 
 4.  **Erode Volume**
 ---
