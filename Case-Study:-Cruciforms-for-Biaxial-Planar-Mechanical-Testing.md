@@ -15,11 +15,10 @@ The following steps will guide users through the **spg** using the **cruciform**
         ```
         $HIP/cruciform/w25r12.5.stl
         ```
-        > **NOTE:** The **$HIP** prefix is used by **Houdini** to point to the program's main directory
-        
-        > **NOTE:** Other geometry extensions, such as .OBJ may be supported... but have not been tested...
-        
-        > **NOTE:** If you DO NOT see the geometry, remember to press `Ctrl + M`
+        > **NOTES:**
+        >   *  The **$HIP** prefix is used by **Houdini** to point to the program's main directory
+        >   *  Other geometry extensions, such as .OBJ may be supported... but have not been tested...
+        >   *  If you DO NOT see the geometry, remember to press `Ctrl + M`
         
 ![Import Geometry](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_import.PNG)   
 
