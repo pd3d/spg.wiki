@@ -37,12 +37,27 @@ The following steps will guide users through the **spg** using the **cruciform**
 ![Voxelize Input Geometry](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_voxelize.PNG)
 
 4.  **Erode Volume**
-    *   In order to generate speckles embededd within the volume, without intersecting with its surfaces _(a)_, an enclosed, scaled-down         variant _(b)_ of the original volume must be created
+    *   In order to generate speckles embedded within the volume, without intersecting with its surfaces _(a)_, an enclosed, scaled-down variant _(b)_ of the original volume must be created
     *   The **VDB Reshape SDF** node generates the new embedded volume by _eroding_ the outermost voxels composing the original volume
     *   More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/vdbreshapesdf.html)
 
 ![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_erode.PNG)
 
+5.  **Generating Random Point Cloud with Eroded Volume**
+    *   In order to generate speckles in a random pattern, we must divide the eroded volume into a point cloud
+    *   The **Points from Volume** node discretizes the eroded volume into evenly (or randomly) spaced points
+    *   Proper strain tracking requires a random distribution or makers, points, or speckles
+    *   Several parameters within the **Points from Volume** node can be modified to modify the randomization of the speckles
+    *   More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/pointsfromvolume.html) 
+
+![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_randpoints.PNG)
+
+4.  **Erode Volume**
+
+
+4.  **Erode Volume**
+
+4.  **Erode Volume**
 ---
 
 ## Discussion
