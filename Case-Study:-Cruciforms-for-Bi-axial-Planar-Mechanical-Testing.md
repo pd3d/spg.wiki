@@ -81,8 +81,14 @@ The following steps will guide users through the **spg** using the **cruciform**
         *   Voxel-base Speckles _(direct output of 7.)_
         *   Voxel-base Cruciform wo. Speckles _(direct output of 8.)_
     *   Converting the geometry type (or primitive type) depends on the manufacturing technology (i.e. surface printing, voxel printing):
-    1.  **Surface Printing** (or standard printing) requires converting volumes to surface files (i.e. .STL, .OBJ)
+        *   **Surface Printing** (or standard printing) requires converting volumes to surface files (i.e. .STL, .OBJ)
+            *   The **Convert VDB** node transforms the voxel-based volume into a surface mesh
+            *   This node must be used on both the voxel-based speckles and cruciform
+            *   More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/convertvdb.html)  
 
+![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_remeshspheres_multiview.PNG)
+
+![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_remesh.PNG)
 ---
 
 ## Discussion
