@@ -61,7 +61,7 @@ The following steps will guide users through the **spg** using the **cruciform**
 
 ![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_spheres_multiview.PNG)
 
-4.  **Convert Speckles to Voxel-based Volumes**
+7.  **Convert Speckles to Voxel-based Volumes**
     *   Speckles must be converted to volumes in order to perform boolean operations
     *   The **VDB from Polygons** node converts the input geometry, tipically in a surface mesh form (.STL, .OBJ), into a voxel-based volume
     *   The process uses [VDB standards](https://www.openvdb.org/about/)
@@ -69,7 +69,10 @@ The following steps will guide users through the **spg** using the **cruciform**
 
 ![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_voxelspheres_multiview.PNG)
 
-4.  **Erode Volume**
+8.  **Combine Volumes**
+    *   To create the desired volumetric speckle pattern, the voxel-based speckles will be subtracted from the original voxel-based cruciform
+    *   The **VDB Combine** node will be used to complete this boolean operation
+    *   More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/vdbcombine.html)
 ---
 
 ## Discussion
