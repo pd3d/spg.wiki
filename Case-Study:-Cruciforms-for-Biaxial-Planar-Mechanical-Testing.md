@@ -105,7 +105,7 @@ The following steps will guide users through the **spg** using the **cruciform**
 
 ![Polyreduce 25%](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_polyreduce_25.PNG)
 
-![File Size Comparison](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_polyreduce_25.PNG)   
+![File Size Comparison](https://github.com/pd3d/spg/blob/master/media/file_size_comparison.PNG)   
 
 11.  **Optimization**
      *   Iterative checks on output meshes
