@@ -113,6 +113,14 @@ The following steps will guide users through the **spg** using the **cruciform**
 12.  **Export Meshes**
      *   Saving meshes to file...
 
+13.  **Printing Demonstration**
+     *   **Surface Printing**
+         *   The resulting speckle and cruciform meshes were uploaded to [GrabCAD Print](https://grabcad.com/print?locale=en) for evaluation, material selection, slicing, and printing
+
+![Assembly ISO View](https://github.com/pd3d/spg/blob/master/media/cruciform_print_iso_view.PNG)
+
+![Assembly ISO Check](https://github.com/pd3d/spg/blob/master/media/cruciform_print_iso_check.PNG)
+    
 ---
 
 ## Discussion
