@@ -80,6 +80,7 @@ The following steps will guide users through the **spg** using the **cruciform**
     *   After performing the combination, two important volumes remain:
         *   Voxel-base Speckles _(direct output of 7.)_
         *   Voxel-base Cruciform wo. Speckles _(direct output of 8.)_
+
     *   Converting the geometry type (or primitive type) depends on the manufacturing technology (i.e. surface printing, voxel printing):
         *   **Surface Printing** (or standard printing) requires converting volumes to surface files (i.e. .STL, .OBJ)
             *   The **Convert VDB** node transforms the voxel-based volume into a surface mesh
@@ -89,6 +90,19 @@ The following steps will guide users through the **spg** using the **cruciform**
 ![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_remeshpheres_multiview.PNG)
 
 ![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_remesh.PNG)
+
+        *   **Voxel Printing** requires advanced voxel-based printers and printing software
+            *   _To do..._     
+
+10.  **Mesh Reduction**
+    *   Reduction of mesh resolution, while conserving features, for more efficient data storage
+
+11.  **Optimization**
+    *   Iterative checks on output meshes
+
+12.  **Export Meshes**
+    *   Saving meshes to file...
+
 ---
 
 ## Discussion
