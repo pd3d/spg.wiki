@@ -81,7 +81,7 @@ The following steps will guide users through the **spg** using the **cruciform**
         *   Voxel-base Speckles _(direct output of 7.)_
         *   Voxel-base Cruciform wo. Speckles _(direct output of 8.)_
     *   Converting the geometry type (or primitive type) depends on the manufacturing technology (i.e. surface printing, voxel printing):
-        9.1. ASDs 
+    1.  **Surface Printing** (or standard printing) requires converting volumes to surface files (i.e. .STL, .OBJ)
 
 ---
 
