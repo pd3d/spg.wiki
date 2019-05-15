@@ -47,14 +47,17 @@ The following steps will guide users through the **spg** using the **cruciform**
     *   In order to generate speckles in a random pattern, we must divide the eroded volume into a point cloud
     *   The **Points from Volume** node discretizes the eroded volume into evenly (or randomly) spaced points
     *   Proper strain tracking requires a random distribution or makers, points, or speckles
+    *   The resulting point cloud acts a reference for the placement of the solid body that represents the speckle
     *   Several parameters within the **Points from Volume** node can be modified to modify the randomization of the speckles
     *   More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/pointsfromvolume.html) 
 
 ![Eroding Volume](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_randpoints.PNG)
 
-4.  **Erode Volume**
+6.  **Generating and Distributing Speckles**
 
-
+    *   More information about the sphere node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/sphere.html)
+    *   More information about the copy node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/copy.html) 
+ 
 4.  **Erode Volume**
 
 4.  **Erode Volume**
