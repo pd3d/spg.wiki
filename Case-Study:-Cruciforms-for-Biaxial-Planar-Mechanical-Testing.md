@@ -1,9 +1,9 @@
 To understand the usage of the SPG, we are supplying an example called **cruciform**. The cruciform geometry is used in biaxial-planar mechanical characterization experiments.
 
 The following steps will guide users through the **spg** using the **cruciform** example:
-> **NOTE:** The following guide was developed and has only been tested for **Houdini 17**
-
-> **NOTE:** The following guide expects user familiarity with **Houdini**
+> **NOTES:**
+>   *  The following guide was developed and has only been tested for **Houdini 17**
+>   *  The following guide expects user familiarity with **Houdini**
 
 0.  **Open spg_v4.hipnc using any Houdini 17 version**
     1.  The **spg** network has been set to **update manually**
