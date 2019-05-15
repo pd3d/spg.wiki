@@ -97,13 +97,13 @@ The following steps will guide users through the **spg** using the **cruciform**
     
 
 10.  **Mesh Reduction**
-    *   Reduction of mesh resolution, while conserving features, for more efficient data storage
+     *   Reduction of mesh resolution, while conserving features, for more efficient data storage
 
 11.  **Optimization**
-    *   Iterative checks on output meshes
+     *   Iterative checks on output meshes
 
 12.  **Export Meshes**
-    *   Saving meshes to file...
+     *   Saving meshes to file...
 
 ---
 
