@@ -1,4 +1,6 @@
-> **NOTE:** This case study was built for **_spg_v4_**
+> **NOTES:**
+>   *  This case study was built for **_spg_v4_**
+>   *  An optimized version of this case study, relying on **_spg_v5_**, can be found [here](https://github.com/pd3d/spg/wiki/Case-Study:-SPG-Optimized-for-Surface-Files)
 
 To understand the usage of the SPG, we are supplying an example called **cruciform**. The cruciform geometry is used in biaxial-planar mechanical characterization experiments.
 
