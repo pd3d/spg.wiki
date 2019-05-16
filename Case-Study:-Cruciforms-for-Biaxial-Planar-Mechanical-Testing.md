@@ -1,4 +1,4 @@
-> **NOTE:** This case study was built for *_spg_v4_*
+> **NOTE:** This case study was built for **_spg_v4_**
 
 To understand the usage of the SPG, we are supplying an example called **cruciform**. The cruciform geometry is used in biaxial-planar mechanical characterization experiments.
 
