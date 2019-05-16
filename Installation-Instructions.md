@@ -4,4 +4,5 @@ The Speckle Pattern Generator (SPG) was developed using [Houdini 17](https://www
   * _Relies heavily on VDBs, thus making the process impractical for surface files_
   * _Future relevance for voxel-based printing_
 * **spg_v5**
+  * _Optimized for surface files_
 
