@@ -7,7 +7,7 @@
 
 ---
 
-### Process
+## Process
 
 0.  **Open spg_v5.hipnc using any Houdini 17 version**
     1.  The **spg** network has been set to **update manually**
@@ -43,7 +43,7 @@
 
 ---
 
-### Comparison
+## Comparison
 
 *   **File Size**
     *  2X to 10X reduction in file size
