@@ -2,6 +2,7 @@
 >   *  This case study was built for **_spg_v5_**
 >   *  This case study was built as an optimized version of **_spg_v4_**
 >   *  Follow this case study for any applications in which the input geometry consists of a surface file (.STL, .OBJ)
+>   *  For best results, operate on (import/export) .OBJ files
 >   *  The following guide was developed and has only been tested for **Houdini 17**
 >   *  The following guide expects user familiarity with **Houdini**
 
@@ -40,6 +41,12 @@
     *  More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/merge.html)
 
 ![Merge](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_opt_merge.PNG)
+
+4.  **Export**
+    *  Export resulting geometries using the **File** node in the _write files_ configuration
+    *  More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/file.html)
+    *  We recommend exporting files as .OBJ
+    *  We recommend that any additional file extension conversions be performed using third-party applications such as [MeshLab](http://www.meshlab.net/)
 
 ---
 
