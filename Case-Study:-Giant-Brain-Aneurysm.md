@@ -11,7 +11,7 @@
 
 <p align="justify">In the present study, we leverage magnetic resonance imaging (MRI) to perform 4D (i.e. three-dimensional and time-resolved) flow measurements in a [3D-printed, rigid] giant brain aneurysm, aiming at investigating the volumetric velocity and pressure fields under a physiological cardiac waveform. The use of a rigid geometry is a widespread computational and experimental practice [and limitation] given the lack of sufficient in vivo data on patient-specific vessel wall constitutive properties [1].</p>
 
-<p align="justify">Our team aims to overcome these limitations by providing researchers with high-fidelity 3D-printed models. High-fidelity models feature mechanical behaviors that approximate human tissue mechanics. These behaviors can be achieved by leveraging the most advanced additive manufacturing systems, like the [Stratasys PolyJet J750](https://www.stratasys.com/3d-printers/j735-j750).</p>
+<p align="justify">Our team aims to overcome these limitations by providing researchers with high-fidelity 3D-printed models. High-fidelity models feature mechanical behaviors that approximate human tissue mechanics. These behaviors can be achieved by leveraging the most advanced additive manufacturing systems, like the</p> [Stratasys PolyJet J750](https://www.stratasys.com/3d-printers/j735-j750).
 
 <p align="justify">In addition to realistic properties, additive manufacturing can be used to enhanced the mechanical characterization process itself. Rather than adapting the model for the placement of surface sensors [1], speckle patterns can be embedded along the model's surface and across its thickness. These patterns can then be used for optical strain tracking!</p>
 
