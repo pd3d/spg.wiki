@@ -52,6 +52,18 @@
     *   Polygon count reduction can decrease the output file size [significantly](https://github.com/pd3d/spg/wiki/Case-Study:-SPG-Optimized-for-Surface-Files)
 
 ![Reduce Polygon Count](https://github.com/pd3d/spg/blob/master/media/ane_fig_spheres_reduce.PNG)
+
+6.  **Reverse Speckle Normals**
+
+![Reverse Normals](https://github.com/pd3d/spg/blob/master/media/ane_fig_spheres_reverse.PNG)
+
+7.  **Merge Meshes**
+    *   Use the merge node to combine the input geometry and the inverted normals of the speckles
+
+![Merge](https://github.com/pd3d/spg/blob/master/media/ane_fig_spheres_merge.PNG)
+
+8.  **Export Surface Files**
+
 ---
 
 ## References
