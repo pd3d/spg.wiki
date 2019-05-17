@@ -131,6 +131,8 @@ The following steps will guide users through the **spg** using the **cruciform**
 ![Assembly ISO View](https://github.com/pd3d/spg/blob/master/media/cruciform_print_iso_view.PNG)
 
 ![Assembly ISO Check](https://github.com/pd3d/spg/blob/master/media/cruciform_print_iso_check.PNG)
+
+![Printed Samples](https://github.com/pd3d/spg/blob/master/media/cruciform_fi_printed.PNG)
     
 ---
 
