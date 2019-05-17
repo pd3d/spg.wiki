@@ -15,7 +15,7 @@ Our team aims to overcome these limitations by providing researchers with high-f
 
 In addition to realistic properties, additive manufacturing can be used to enhanced the mechanical characterization process itself. Rather than adapting the model for the placement of surface sensors [1], speckle patterns can be embedded along the model's surface and across its thickness. These patterns can then be used for optical strain tracking!
 
-The following tutorial describes this process...</div>
+The following tutorial describes this process...
 
 ---
 
