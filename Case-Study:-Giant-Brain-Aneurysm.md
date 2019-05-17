@@ -34,11 +34,18 @@
 
 2.  **Convert Input Geometry into Voxel-based Volume**
 
-![Import Geometry](https://github.com/pd3d/spg/blob/master/media/ane_fig_voxel.PNG)
+![Voxelize Geometry](https://github.com/pd3d/spg/blob/master/media/ane_fig_voxel.PNG)
 
-3.  **Convert Input Geometry into Voxel-based Volume**
+3.  **Erode Voxel-based Volume**
 
-![Import Geometry](https://github.com/pd3d/spg/blob/master/media/ane_fig_voxel.PNG)
+![Erode Volume](https://github.com/pd3d/spg/blob/master/media/ane_fig_erodevoxel.PNG)
+
+4.  **Generate Speckles**
+    *   Generate reference, randomly distributed points using **Points from Volume**
+    *   Use **Sphere** as a mesh primitive to generate speckles
+    *   Use **Copy Stamp** to propagate sphere primitives to each point reference location
+
+![Generate Speckles](https://github.com/pd3d/spg/blob/master/media/ane_fig_spheres.PNG)
   
 ---
 
