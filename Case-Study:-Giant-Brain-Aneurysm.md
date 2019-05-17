@@ -46,7 +46,12 @@
     *   Use **Copy Stamp** to propagate sphere primitives to each point reference location
 
 ![Generate Speckles](https://github.com/pd3d/spg/blob/master/media/ane_fig_spheres.PNG)
-  
+
+5.  **Reduce Speckle Polygon Count**
+    *   Polygon count reduction is optional but recommended
+    *   Polygon count reduction can decrease the output file size [significantly](https://github.com/pd3d/spg/wiki/Case-Study:-SPG-Optimized-for-Surface-Files)
+
+![Reduce Polygon Count](https://github.com/pd3d/spg/blob/master/media/ane_fig_spheres_reduce.PNG)
 ---
 
 ## References
