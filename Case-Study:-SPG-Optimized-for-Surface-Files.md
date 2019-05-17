@@ -5,7 +5,7 @@
 >   *  The following guide was developed and has only been tested for **Houdini 17**
 >   *  The following guide expects user familiarity with **Houdini**
 
-0.  **Open spg_v5.hipnc using any Houdini 17 version**
+## 0.  **Open spg_v5.hipnc using any Houdini 17 version**
     1.  The **spg** network has been set to **update manually**
         *   We highly recommend that this option is conserved by the user
         *   Certain operations in the network can highjack the computer's RAM (depending on the input model)
@@ -36,4 +36,6 @@
     *  More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/merge.html)
 
 ![Polygon Reduction Spheres](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_opt_merge.PNG)
+
+---
 
