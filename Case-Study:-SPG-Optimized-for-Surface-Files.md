@@ -15,7 +15,7 @@
     *  The _spg_v5.hipnc_ network looks almost identical to that of its predecessor
     *  The _spg_v5.hipnc_ network relies on surface normal inversion and merging as opposed to voxel-based volumes and boolean operations
 
-2.  **Tune the Speckles' Polygon Count**
+2.  **Tune Speckles Polygon Count**
     *  Instead of converting the speckles into a voxel-based volume, the program uses them as surfaces
     *  The **PolyReduce** node can reduce the number of polygons describing speckles' mesh by percentage and quality
     *  The polygon reduction can be mediated to ensure the preservation of important features
@@ -23,4 +23,9 @@
 
 ![Polygon Reduction Spheres](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_opt_polyreduce_spheres.PNG)
 
+3.  **Reverse Normals**
+    *  Rather than subtracting volumes, _spg_v5_ uses the inverted normals of the speckles' surface to generate corresponding cavities in the original mesh
+    *  The **Reverse** node can invert the normals of any surface mesh
+    *  More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/reverse.html)
 
+![Polygon Reduction Spheres](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_opt_reverse_spheres.PNG)
