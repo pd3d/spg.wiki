@@ -42,7 +42,7 @@
 ### Comparison
 
 *   **File Size**
-    *  2X top 10X reduction in file size
+    *  2X to 10X reduction in file size
 
 ![File Size spg_v4](https://github.com/pd3d/spg/blob/master/media/file_size_comparison.PNG)
 
