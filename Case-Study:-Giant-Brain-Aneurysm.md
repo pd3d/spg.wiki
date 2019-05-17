@@ -21,7 +21,25 @@
 
 ## Process
 
+0.  **Open spg_v5.hipnc using any Houdini 17 version**
+    1.  The **spg** network has been set to **update manually**
+        *   We highly recommend that this option is conserved by the user
+        *   Certain operations in the network can highjack the computer's RAM (depending on the input model)
 
+1.  **Import Geometry**
+    *   Use **File** node set to _read files_
+    *   Import the file named **_ane_mesh.stl_**
+
+![Import Geometry](https://github.com/pd3d/spg/blob/master/media/ane_fig_import.PNG)  
+
+2.  **Convert Input Geometry into Voxel-based Volume**
+
+![Import Geometry](https://github.com/pd3d/spg/blob/master/media/ane_fig_voxel.PNG)
+
+3.  **Convert Input Geometry into Voxel-based Volume**
+
+![Import Geometry](https://github.com/pd3d/spg/blob/master/media/ane_fig_voxel.PNG)
+  
 ---
 
 ## References
