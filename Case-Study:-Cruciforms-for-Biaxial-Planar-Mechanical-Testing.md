@@ -118,8 +118,11 @@ The following steps will guide users through the **spg** using the **cruciform**
 11.  **Optimization**
      *   Iterative checks on output meshes
 
-12.  **Export Meshes**
-     *   Saving meshes to file...
+12.  **Export**
+    *  Export resulting geometries using the **File** node in the _write files_ configuration
+    *  More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/file.html)
+    *  We recommend exporting files as .OBJ
+    *  We recommend that any additional file extension conversions be performed using third-party applications such as [MeshLab](http://www.meshlab.net/)
 
 13.  **Printing Demonstration**
      *   **Surface Printing**
