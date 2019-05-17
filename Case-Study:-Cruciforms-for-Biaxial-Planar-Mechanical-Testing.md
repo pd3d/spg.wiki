@@ -1,7 +1,6 @@
 > **NOTES:**
 >   *  This case study was built for **_spg_v4_**
->   *  An optimized version of this case study, relying on **_spg_v5_**, can be found [here]
-(https://github.com/pd3d/spg/wiki/Case-Study:-SPG-Optimized-for-Surface-Files)
+>   *  An optimized version of this case study, relying on **_spg_v5_**, can be found [here](https://github.com/pd3d/spg/wiki/Case-Study:-SPG-Optimized-for-Surface-Files)
 >   *  The following guide was developed and has only been tested for **Houdini 17**
 >   *  The following guide expects user familiarity with **Houdini**
 
