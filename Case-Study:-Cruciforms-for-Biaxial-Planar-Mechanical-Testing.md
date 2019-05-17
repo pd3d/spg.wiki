@@ -1,13 +1,17 @@
 > **NOTES:**
 >   *  This case study was built for **_spg_v4_**
->   *  An optimized version of this case study, relying on **_spg_v5_**, can be found [here](https://github.com/pd3d/spg/wiki/Case-Study:-SPG-Optimized-for-Surface-Files)
+>   *  An optimized version of this case study, relying on **_spg_v5_**, can be found [here]
+(https://github.com/pd3d/spg/wiki/Case-Study:-SPG-Optimized-for-Surface-Files)
+>   *  The following guide was developed and has only been tested for **Houdini 17**
+>   *  The following guide expects user familiarity with **Houdini**
+
+---
+
+## Introduction
 
 To understand the usage of the SPG, we are supplying an example called **cruciform**. The cruciform geometry is used in biaxial-planar mechanical characterization experiments.
 
 The following steps will guide users through the **spg** using the **cruciform** example:
-> **NOTES:**
->   *  The following guide was developed and has only been tested for **Houdini 17**
->   *  The following guide expects user familiarity with **Houdini**
 
 ---
 
@@ -132,7 +136,7 @@ The following steps will guide users through the **spg** using the **cruciform**
 
 ![Assembly ISO Check](https://github.com/pd3d/spg/blob/master/media/cruciform_print_iso_check.PNG)
 
-![Printed Samples](https://github.com/pd3d/spg/blob/master/media/cruciform_fi_printed.PNG)
+![Printed Samples](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_printed.jpg)
     
 ---
 
