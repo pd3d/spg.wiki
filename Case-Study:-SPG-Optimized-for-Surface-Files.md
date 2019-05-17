@@ -24,8 +24,13 @@
 ![Polygon Reduction Spheres](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_opt_polyreduce_spheres.PNG)
 
 3.  **Reverse Normals**
-    *  Rather than subtracting volumes, _spg_v5_ uses the inverted normals of the speckles' surface to generate corresponding cavities in the original mesh
+    *  The program calculates the inverse normals of the speckles' surface to generate corresponding cavities in the original mesh
     *  The **Reverse** node can invert the normals of any surface mesh
     *  More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/reverse.html)
 
 ![Polygon Reduction Spheres](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_opt_reverse_spheres.PNG)
+
+4.  **Merge**
+    *  Rather than subtracting volumes, the program combines the original surface mesh with the inverted normals of the generated speckles
+    *  The **Merge** node can combine all input surfaces in one
+    *  More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/merge.html)
