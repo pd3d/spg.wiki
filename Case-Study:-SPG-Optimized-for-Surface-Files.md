@@ -28,16 +28,22 @@
     *  The **Reverse** node can invert the normals of any surface mesh
     *  More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/reverse.html)
 
-![Polygon Reduction Spheres](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_opt_reverse_spheres.PNG)
+![Spheres Normal Reversal](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_opt_reverse_spheres.PNG)
 
 4.  **Merge**
     *  Rather than subtracting volumes, the program combines the original surface mesh with the inverted normals of the generated speckles
     *  The **Merge** node can combine all input surfaces in one
     *  More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/merge.html)
 
-![Polygon Reduction Spheres](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_opt_merge.PNG)
+![Merge](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_opt_merge.PNG)
 
 ---
 
 ### Comparison
 
+*   **File Size**
+    *  2X top 10X reduction in file size
+
+![File Size spg_v4](https://github.com/pd3d/spg/blob/master/media/file_size_comparison.PNG)
+
+![File Size spg_v5](https://github.com/pd3d/spg/blob/master/media/file_size_comparison_opt.PNG)
