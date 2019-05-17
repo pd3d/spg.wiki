@@ -21,6 +21,6 @@
     *  The polygon reduction can be mediated to ensure the preservation of important features
     *  More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/polyreduce.html)
 
-
+![Polygon Reduction Spheres](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_opt_polyreduce_spheres.PNG)
 
 
