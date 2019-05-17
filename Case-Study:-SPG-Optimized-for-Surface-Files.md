@@ -42,7 +42,7 @@
 
 ![Merge](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_opt_merge.PNG)
 
-4.  **Export**
+5.  **Export**
     *  Export resulting geometries using the **File** node in the _write files_ configuration
     *  More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/file.html)
     *  We recommend exporting files as .OBJ
