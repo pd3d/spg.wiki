@@ -9,6 +9,10 @@ The following steps will guide users through the **spg** using the **cruciform**
 >   *  The following guide was developed and has only been tested for **Houdini 17**
 >   *  The following guide expects user familiarity with **Houdini**
 
+---
+
+### Process
+
 0.  **Open spg_v4.hipnc using any Houdini 17 version**
     1.  The **spg** network has been set to **update manually**
         *   We highly recommend that this option is conserved by the user
