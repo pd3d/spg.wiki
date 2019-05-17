@@ -10,7 +10,10 @@
         *   We highly recommend that this option is conserved by the user
         *   Certain operations in the network can highjack the computer's RAM (depending on the input model)
 
-The spg_v5.hipnc network looks almost identical to that of its predecessor, with the following simplifications:
+
+1. - 6. The spg_v5.hipnc network looks almost identical to that of its predecessor
+
+7.  dfv.df
 
 
 
