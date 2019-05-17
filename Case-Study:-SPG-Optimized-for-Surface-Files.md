@@ -34,3 +34,6 @@
     *  Rather than subtracting volumes, the program combines the original surface mesh with the inverted normals of the generated speckles
     *  The **Merge** node can combine all input surfaces in one
     *  More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/merge.html)
+
+![Polygon Reduction Spheres](https://github.com/pd3d/spg/blob/master/media/cruciform_fig_opt_merge.PNG)
+
