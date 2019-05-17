@@ -7,7 +7,7 @@
 
 ## Introduction
 
-<p align="justify">Brain aneurysms have a prevalence rate of 3-5% in the general population having an overall rupture risk of 1.2% within 5 years from diagnosis. According to the Brain Aneurysm Foundation, there are more than three brain aneurysm ruptures every hour across the United States and approximately half a million deaths worldwide each year [1].</p>
+<p align="justify">Brain aneurysms have a prevalence rate of 3-5% in the general population having an overall rupture risk of 1.2% within 5 years from diagnosis. According to the Brain Aneurysm Foundation, there are more than three brain aneurysm ruptures every hour across the United States and approximately half a million deaths worldwide each year [1].
 
 In the present study, we leverage magnetic resonance imaging (MRI) to perform 4D (i.e. three-dimensional and time-resolved) flow measurements in a [3D-printed, rigid] giant brain aneurysm, aiming at investigating the volumetric velocity and pressure fields under a physiological cardiac waveform. The use of a rigid geometry is a widespread computational and experimental practice [and limitation] given the lack of sufficient in vivo data on patient-specific vessel wall constitutive properties [1].
 
@@ -15,7 +15,7 @@ Our team aims to overcome these limitations by providing researchers with high-f
 
 In addition to realistic properties, additive manufacturing can be used to enhanced the mechanical characterization process itself. Rather than adapting the model for the placement of surface sensors [1], speckle patterns can be embedded along the model's surface and across its thickness. These patterns can then be used for optical strain tracking!
 
-The following tutorial describes this process...
+The following tutorial describes this process...</p>
 
 ---
 
