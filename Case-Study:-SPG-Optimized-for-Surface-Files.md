@@ -11,9 +11,15 @@
         *   Certain operations in the network can highjack the computer's RAM (depending on the input model)
 
 
-1. - 6. The spg_v5.hipnc network looks almost identical to that of its predecessor
+1.  **Repeat steps 1-6 of the _Case Study: Cruciforms for Biaxial Planar Mechanical Testing_ [guide](https://github.com/pd3d/spg/wiki/Case-Study:-Cruciforms-for-Biaxial-Planar-Mechanical-Testing)**
+    *  The _spg_v5.hipnc_ network looks almost identical to that of its predecessor
+    *  The _spg_v5.hipnc_ network relies on surface normal inversion and merging as opposed to voxel-based volumes and boolean operations
 
-7.  dfv.df
+2.  **Tune the Speckles' Polygon Count**
+    *  Instead of converting the speckles into a voxel-based volume, the program uses them as surfaces
+    *  The **PolyReduce** node can reduce the number of polygons describing speckles' mesh by percentage and quality
+    *  The polygon reduction can be mediated to ensure the preservation of important features
+    *  More information about the parameters of this node can be found [here](https://www.sidefx.com/docs/houdini/nodes/sop/polyreduce.html)
 
 
 
