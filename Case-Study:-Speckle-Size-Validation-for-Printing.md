@@ -35,13 +35,16 @@ When dealing with embedded geometries in Houdini, it is easy to lose a sense of 
 3.  **Slice Viewer**
     * Using the [Volume Slice](https://www.sidefx.com/docs/houdini/nodes/sop/volumeslice.html) and [Merge](https://www.sidefx.com/docs/houdini/nodes/sop/merge.html) nodes, the validation network allows users to visualize cross-sections of the combined voxel-based volumes, for the purpose of inspecting the ratio/proportion between speckles and model thickness (thickness of the aneurysm wall)
 
+![Slice Viewer](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_slice_view.PNG)
+
 > **NOTE:**
 > * Visual inspection may be enough for some users, rendering the rest of the guide as **optional**
-> * **However**, the need for further resizing of the model outside of Houdini (i.e. scale changes within the printer's >slicer) would benefit from the fabrication of a **slice** or **section** of the final model
+> * **However**, the need for further resizing of the model outside of Houdini (i.e. scale changes within the printer's slicer) would benefit from the fabrication of a **slice** or **section** of the final model
+> * The remaining steps of this guide discuss the fabrication of said **slice** or **segment**
 
 ![Slice Viewer](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_slice_view.PNG)
 
-4.  **Generate Speckles**
+4.  **Cut Slice or Segment**
     *   Generate reference, randomly distributed points using **Points from Volume**
     *   Use **Sphere** as a mesh primitive to generate speckles
     *   Use **Copy Stamp** to propagate sphere primitives to each point reference location
