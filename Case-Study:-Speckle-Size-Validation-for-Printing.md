@@ -30,9 +30,10 @@ When dealing with embedded geometries in Houdini, it is easy to lose a sense of 
     *   Using [VDB Combine](https://www.sidefx.com/docs/houdini/nodes/sop/vdbcombine.html), subtract the voxel-based base 
         geometry (in this case the aneurysm model) and the voxel-based speckles
 
-![Voxelize Geometry](https://github.com/pd3d/spg/blob/master/media/ane_fig_voxel.PNG)
+![Subtract Volumes](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_combine.PNG)
 
-3.  **Erode Voxel-based Volume**
+3.  **Slice Viewer**
+    * Using the [Volume Slice](https://www.sidefx.com/docs/houdini/nodes/sop/volumeslice.html) and [Merge](https://www.sidefx.com/docs/houdini/nodes/sop/merge.html) nodes, the validation network allows users to visualize cross-sections of the combined, voxel-based volumes, for the purpose of inspecting the ratio/proportion between speckles and model thickness (thickness of the aneurysm wall)
 
 ![Erode Volume](https://github.com/pd3d/spg/blob/master/media/ane_fig_erodevoxel.PNG)
 
