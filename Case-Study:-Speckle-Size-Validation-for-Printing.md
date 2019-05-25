@@ -49,19 +49,21 @@ When dealing with embedded geometries in Houdini, it is easy to lose a sense of 
     * Using the [Box](https://www.sidefx.com/docs/houdini/nodes/sop/box.html) node, the user uses the slice as a reference to fabricate a thin box
     * Using the [Transform](https://www.sidefx.com/docs/houdini/nodes/sop/transform.html) node, the user can resize said box to cut as much of the model as needed  
 
-5.  **Reduce Speckle Polygon Count**
-    *   Polygon count reduction is optional but recommended
-    *   Polygon count reduction can decrease the output file size [significantly](https://github.com/pd3d/spg/wiki/Case-Study:-SPG-Optimized-for-Surface-Files)
+![Slice Cut](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_slice_cut.PNG)
 
-![Reduce Polygon Count](https://github.com/pd3d/spg/blob/master/media/ane_fig_spheres_reduce.PNG)
+5.  **Cut and Remesh**
+    * Using the [Boolean](https://www.sidefx.com/docs/houdini/nodes/sop/boolean.html) node, the program cuts the model using the cut box/plane/slice
+    * Two [Boolean](https://www.sidefx.com/docs/houdini/nodes/sop/boolean.html) nodes are used, one for the speckles and one for the base model (in this case, the aneurysm)
+    * Using the [Remesh](https://www.sidefx.com/docs/houdini/nodes/sop/remesh.html) node, create an adaptive mesh for both models
 
-6.  **Reverse Speckle Normals**
+![Remesh](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_remesh.PNG)
 
-![Reverse Normals](https://github.com/pd3d/spg/blob/master/media/ane_fig_spheres_reverse.PNG)
+> **NOTE:**
+> * The resultant mesh from the [Boolean](https://www.sidefx.com/docs/houdini/nodes/sop/boolean.html) operation may not be proper for slicing and 3D printing
+> * Using the [Remesh](https://www.sidefx.com/docs/houdini/nodes/sop/remesh.html) is highly recommended
 
-7.  **Merge Meshes**
-    *   Use the merge node to combine the input geometry and the inverted normals of the speckles
+![Remesh](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_noremesh.PNG)
 
-![Merge](https://github.com/pd3d/spg/blob/master/media/ane_fig_spheres_merge.PNG)
+6.  **Export Surface Files**
 
-8.  **Export Surface Files**
+
