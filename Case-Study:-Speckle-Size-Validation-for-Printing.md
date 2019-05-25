@@ -42,8 +42,6 @@ When dealing with embedded geometries in Houdini, it is easy to lose a sense of 
 > * **However**, the need for further resizing of the model outside of Houdini (i.e. scale changes within the printer's slicer) would benefit from the fabrication of a **slice** or **section** of the final model
 > * The remaining steps of this guide discuss the fabrication of said **slice** or **segment**
 
-![Slice Viewer](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_slice_view.PNG)
-
 4.  **Cut Slice or Segment**
     * Using the [Switch](https://www.sidefx.com/docs/houdini/nodes/sop/switch.html) node, the user can select the best slice for fabrication
     * Using the [Box](https://www.sidefx.com/docs/houdini/nodes/sop/box.html) node, the user uses the slice as a reference to fabricate a thin box
