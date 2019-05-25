@@ -22,13 +22,13 @@ When dealing with embedded geometries in Houdini, it is easy to lose a sense of 
         *   We highly recommend that this option is conserved by the user
         *   Certain operations in the network can highjack the computer's RAM (depending on the input model)
 
-1.  **Import Geometry**
-    *   Use **File** node set to _read files_
-    *   Import the file named **_ane_mesh.stl_**
+1.  **Convert Speckels into Voxel-based Volumes**
 
-![Import Geometry](https://github.com/pd3d/spg/blob/master/media/ane_fig_import.PNG)  
+![Voxelize Speckles](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_voxelize_speckles.PNG)  
 
-2.  **Convert Input Geometry into Voxel-based Volume**
+2.  **Subtract Volumes**
+    *   Using (VDB Combine)[https://www.sidefx.com/docs/houdini/nodes/sop/vdbcombine.html], subtract the voxel-based base 
+        geometry (in this case the aneurysm model) and the voxel-based speckles
 
 ![Voxelize Geometry](https://github.com/pd3d/spg/blob/master/media/ane_fig_voxel.PNG)
 
