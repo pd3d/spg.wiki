@@ -45,7 +45,7 @@ When dealing with embedded geometries in Houdini, it is easy to lose a sense of 
 4.  **Cut Slice or Segment**
     * Using the [Switch](https://www.sidefx.com/docs/houdini/nodes/sop/switch.html) node, the user can select the best slice for fabrication
     * Using the [Box](https://www.sidefx.com/docs/houdini/nodes/sop/box.html) node, the user uses the slice as a reference to fabricate a thin box
-    * Using the [Transform](https://www.sidefx.com/docs/houdini/nodes/sop/transform.html) node, the user can resize said box to cut as much of the model as needed  
+    * Using the [Transform](https://www.sidefx.com/docs/houdini/nodes/sop/xform.html) node, the user can resize said box to cut as much of the model as needed  
 
 ![Slice Cut](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_slice_cut.PNG)
 
