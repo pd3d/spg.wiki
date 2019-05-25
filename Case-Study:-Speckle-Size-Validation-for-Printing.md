@@ -4,12 +4,15 @@
 >   *  The following guide was developed and has only been tested for **Houdini 17**
 >   *  The following guide expects user familiarity with **Houdini**
 
+
 ---
 
 ## Introduction
 
 When dealing with embedded geometries in Houdini, it is easy to lose a sense of dimensionality. While Houdini allows users to create infinitesimal objects, manufacturing technologies have size limitations. To test the model manufacturing feasibility, without committing the printer to the material and time of the actual part, a new validation section has been added to the **_spg_v5_** network.
- 
+
+![Validation Network](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_network.PNG)
+
 ---
 
 ## Process
