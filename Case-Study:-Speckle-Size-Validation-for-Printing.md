@@ -33,9 +33,12 @@ When dealing with embedded geometries in Houdini, it is easy to lose a sense of 
 ![Subtract Volumes](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_combine.PNG)
 
 3.  **Slice Viewer**
-    * Using the [Volume Slice](https://www.sidefx.com/docs/houdini/nodes/sop/volumeslice.html) and [Merge](https://www.sidefx.com/docs/houdini/nodes/sop/merge.html) nodes, the validation network allows users to visualize cross-sections of the combined, voxel-based volumes, for the purpose of inspecting the ratio/proportion between speckles and model thickness (thickness of the aneurysm wall)
+    * Using the [Volume Slice](https://www.sidefx.com/docs/houdini/nodes/sop/volumeslice.html) and [Merge](https://www.sidefx.com/docs/houdini/nodes/sop/merge.html) nodes, the validation network allows users to visualize cross-sections of the combined voxel-based volumes, for the purpose of inspecting the ratio/proportion between speckles and model thickness (thickness of the aneurysm wall)
 
-![Erode Volume](https://github.com/pd3d/spg/blob/master/media/ane_fig_erodevoxel.PNG)
+> **NOTE:**
+> * Visual inspection may be enough for some users
+
+![Slice Viewer](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_slice_view.PNG)
 
 4.  **Generate Speckles**
     *   Generate reference, randomly distributed points using **Points from Volume**
