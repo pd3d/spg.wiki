@@ -45,11 +45,9 @@ When dealing with embedded geometries in Houdini, it is easy to lose a sense of 
 ![Slice Viewer](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_slice_view.PNG)
 
 4.  **Cut Slice or Segment**
-    *   Generate reference, randomly distributed points using **Points from Volume**
-    *   Use **Sphere** as a mesh primitive to generate speckles
-    *   Use **Copy Stamp** to propagate sphere primitives to each point reference location
-
-![Generate Speckles](https://github.com/pd3d/spg/blob/master/media/ane_fig_spheres.PNG)
+    * Using the [Switch](https://www.sidefx.com/docs/houdini/nodes/sop/switch.html) node, the user can select the best slice for fabrication
+    * Using the [Box](https://www.sidefx.com/docs/houdini/nodes/sop/box.html) node, the user uses the slice as a reference to fabricate a thin box
+    * Using the [Transform](https://www.sidefx.com/docs/houdini/nodes/sop/transform.html) node, the user can resize said box to cut as much of the model as needed  
 
 5.  **Reduce Speckle Polygon Count**
     *   Polygon count reduction is optional but recommended
