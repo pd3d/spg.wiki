@@ -3,3 +3,56 @@
 >   *  This case study follows the [Giant Brain Aneurysm](https://github.com/pd3d/spg/wiki/Case-Study:-Giant-Brain-Aneurysm) case
 >   *  The following guide was developed and has only been tested for **Houdini 17**
 >   *  The following guide expects user familiarity with **Houdini**
+
+---
+
+## Introduction
+
+When dealing with embedded geometries in Houdini, it is easy to lose a sense of dimensionality. While Houdini allows users to create infinitesimal objects, manufacturing technologies have size limitations. To test the model manufacturing feasibility, without committing the printer to the material and time of the actual part, a new validation section has been added to the **_spg_v5_** network.
+ 
+---
+
+## Process
+
+0.  **Open spg_v5.hipnc using any Houdini 17 version**
+    1.  The **spg** network has been set to **update manually**
+        *   We highly recommend that this option is conserved by the user
+        *   Certain operations in the network can highjack the computer's RAM (depending on the input model)
+
+1.  **Import Geometry**
+    *   Use **File** node set to _read files_
+    *   Import the file named **_ane_mesh.stl_**
+
+![Import Geometry](https://github.com/pd3d/spg/blob/master/media/ane_fig_import.PNG)  
+
+2.  **Convert Input Geometry into Voxel-based Volume**
+
+![Voxelize Geometry](https://github.com/pd3d/spg/blob/master/media/ane_fig_voxel.PNG)
+
+3.  **Erode Voxel-based Volume**
+
+![Erode Volume](https://github.com/pd3d/spg/blob/master/media/ane_fig_erodevoxel.PNG)
+
+4.  **Generate Speckles**
+    *   Generate reference, randomly distributed points using **Points from Volume**
+    *   Use **Sphere** as a mesh primitive to generate speckles
+    *   Use **Copy Stamp** to propagate sphere primitives to each point reference location
+
+![Generate Speckles](https://github.com/pd3d/spg/blob/master/media/ane_fig_spheres.PNG)
+
+5.  **Reduce Speckle Polygon Count**
+    *   Polygon count reduction is optional but recommended
+    *   Polygon count reduction can decrease the output file size [significantly](https://github.com/pd3d/spg/wiki/Case-Study:-SPG-Optimized-for-Surface-Files)
+
+![Reduce Polygon Count](https://github.com/pd3d/spg/blob/master/media/ane_fig_spheres_reduce.PNG)
+
+6.  **Reverse Speckle Normals**
+
+![Reverse Normals](https://github.com/pd3d/spg/blob/master/media/ane_fig_spheres_reverse.PNG)
+
+7.  **Merge Meshes**
+    *   Use the merge node to combine the input geometry and the inverted normals of the speckles
+
+![Merge](https://github.com/pd3d/spg/blob/master/media/ane_fig_spheres_merge.PNG)
+
+8.  **Export Surface Files**
