@@ -27,7 +27,7 @@ When dealing with embedded geometries in Houdini, it is easy to lose a sense of 
 ![Voxelize Speckles](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_voxelize_speckles.PNG)  
 
 2.  **Subtract Volumes**
-    *   Using (VDB Combine)[https://www.sidefx.com/docs/houdini/nodes/sop/vdbcombine.html] , subtract the voxel-based base 
+    *   Using [VDB Combine](https://www.sidefx.com/docs/houdini/nodes/sop/vdbcombine.html), subtract the voxel-based base 
         geometry (in this case the aneurysm model) and the voxel-based speckles
 
 ![Voxelize Geometry](https://github.com/pd3d/spg/blob/master/media/ane_fig_voxel.PNG)
