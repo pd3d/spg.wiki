@@ -70,4 +70,5 @@ When dealing with embedded geometries in Houdini, it is easy to lose a sense of 
 
 6.  **Printed Slices**
 
+![Printed](https://github.com/pd3d/spg/blob/master/media/ane_fig_printed_slice.jpg)
 ![Printed](https://github.com/pd3d/spg/blob/master/media/ane_fig_printed_slice_3.png)
