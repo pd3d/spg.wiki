@@ -66,8 +66,8 @@ When dealing with embedded geometries in Houdini, it is easy to lose a sense of 
 
 7.  **Visualizing in Printer Slicer**
 
-![Remesh](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_slicer.PNG)
+![GrabCAD Print](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_slicer.PNG)
 
 6.  **Printed Slices**
 
-![Remesh](https://github.com/pd3d/spg/blob/master/media/ane_fig_printed_slice_3.PNG)
+![Printed](https://github.com/pd3d/spg/blob/master/media/ane_fig_printed_slice_3.png)
