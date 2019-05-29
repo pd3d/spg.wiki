@@ -67,6 +67,7 @@ When dealing with embedded geometries in Houdini, it is easy to lose a sense of 
 7.  **Visualizing in Printer Slicer**
     * Printer slicers like GrabCAD Print can give the user some preview of the print, but do not necessarily advice the user on the effects of scaling the object
     * For demonstration, three copies of the exported slices were printed (100%, 75%, and 50% scale)
+
 ![GrabCAD Print](https://github.com/pd3d/spg/blob/master/media/ane_fig_validation_slicer.PNG)
 
 6.  **Printed Slices**
